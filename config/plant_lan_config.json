@@ -1,0 +1,22 @@
+{
+  "central": {
+    "name": "FFPL Central Plant LAN Dashboard",
+    "read_only": true
+  },
+  "lines": [
+    {
+      "id": "stratapore",
+      "name": "Stratapore",
+      "base_url": "",
+      "enabled": false,
+      "timeout_seconds": 5
+    },
+    {
+      "id": "osp",
+      "name": "OSP",
+      "base_url": "",
+      "enabled": false,
+      "timeout_seconds": 5
+    }
+  ]
+}
